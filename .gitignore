@@ -61,3 +61,25 @@ dist/
 **/~$*.docx
 
 .streamlit/secrets.toml
+
+# Generated experiment outputs
+runs/
+**/results/auc_extension/
+auc_smoke_outputs/
+
+# Raw training data
+**/data/raw/
+
+# Local Python environments and caches
+.venv*/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+
+# Local app databases and secrets
+*.sqlite*
+*.db
+*.db-*
+.env
+**/.streamlit/secrets.toml

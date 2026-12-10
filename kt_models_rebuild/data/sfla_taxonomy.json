@@ -1,0 +1,94 @@
+[
+  {
+    "skill_id": "KC01",
+    "name": "Propositional logic",
+    "prerequisites": [],
+    "mapping_status": "existing_project_taxonomy"
+  },
+  {
+    "skill_id": "KC02",
+    "name": "Predicates and quantifiers",
+    "prerequisites": [
+      "KC01"
+    ],
+    "mapping_status": "existing_project_taxonomy"
+  },
+  {
+    "skill_id": "KC03",
+    "name": "Set notation",
+    "prerequisites": [],
+    "mapping_status": "existing_project_taxonomy"
+  },
+  {
+    "skill_id": "KC04",
+    "name": "Set operations",
+    "prerequisites": [
+      "KC03"
+    ],
+    "mapping_status": "existing_project_taxonomy"
+  },
+  {
+    "skill_id": "KC05",
+    "name": "Power sets and Cartesian products",
+    "prerequisites": [
+      "KC03"
+    ],
+    "mapping_status": "existing_project_taxonomy"
+  },
+  {
+    "skill_id": "KC06",
+    "name": "Set proofs",
+    "prerequisites": [
+      "KC01",
+      "KC04"
+    ],
+    "mapping_status": "existing_project_taxonomy"
+  },
+  {
+    "skill_id": "KC07",
+    "name": "Mathematical induction",
+    "prerequisites": [
+      "KC06"
+    ],
+    "mapping_status": "existing_project_taxonomy"
+  },
+  {
+    "skill_id": "KC08",
+    "name": "Function properties",
+    "prerequisites": [
+      "KC03"
+    ],
+    "mapping_status": "existing_project_taxonomy"
+  },
+  {
+    "skill_id": "KC09",
+    "name": "Composition and inverses",
+    "prerequisites": [
+      "KC08"
+    ],
+    "mapping_status": "existing_project_taxonomy"
+  },
+  {
+    "skill_id": "KC10",
+    "name": "Matrix operations",
+    "prerequisites": [],
+    "mapping_status": "proposed_for_module_review"
+  },
+  {
+    "skill_id": "KC11",
+    "name": "Linear systems",
+    "prerequisites": [
+      "KC10"
+    ],
+    "mapping_status": "proposed_for_module_review"
+  },
+  {
+    "skill_id": "KC12",
+    "name": "Vectors and linear transformations",
+    "prerequisites": [
+      "KC10",
+      "KC11"
+    ],
+    "mapping_status": "proposed_for_module_review"
+  }
+]

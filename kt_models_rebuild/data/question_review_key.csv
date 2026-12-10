@@ -1,0 +1,91 @@
+item_id,skill_id,item_role,question_text,correct_option,explanation,review_status
+SFLA_APP_001,KC01,practice,Which expression is logically equivalent to P → Q?,C,An implication P → Q is equivalent to ¬P ∨ Q.,approved
+SFLA_APP_002,KC01,practice,"Using De Morgan's law, what is the negation of P ∧ Q?",B,The negation of a conjunction is the disjunction of the individual negations.,approved
+SFLA_APP_003,KC01,practice,In which case is the implication P → Q false?,B,An implication is false only when its antecedent is true and its consequent is false.,approved
+SFLA_APP_004,KC02,practice,What is the negation of ∀x P(x)?,B,The negation states that there is at least one x for which P(x) is false.,approved
+SFLA_APP_005,KC02,practice,What is the negation of ∃x P(x)?,A,"If no x satisfies P, then P is false for every x.",approved
+SFLA_APP_006,KC02,practice,Which expression means 'every learner attempted at least one question'?,B,"For every learner l, there must exist at least one question q that the learner attempted.",approved
+SFLA_APP_007,KC03,practice,Which symbol means that an object is an element of a set?,B,The symbol ∈ denotes membership of a set.,approved
+SFLA_APP_008,KC03,practice,"Let A = {1, {2}, 3}. Which statement is true?",B,The set {2} is itself listed as an element of A. The number 2 is not listed separately.,approved
+SFLA_APP_009,KC03,practice,Which set is described by {x ∈ ℤ | x² < 5}?,B,"The integers whose squares are less than 5 are −2, −1, 0, 1 and 2.",approved
+SFLA_APP_010,KC04,practice,"If A = {1, 2, 3} and B = {3, 4, 5}, what is A ∩ B?",B,The intersection contains elements found in both sets.,approved
+SFLA_APP_011,KC04,practice,"If A = {1, 2, 3, 4} and B = {3, 4, 5}, what is A \ B?",A,A \ B contains elements that belong to A but not to B.,approved
+SFLA_APP_012,KC04,practice,Which expression is equivalent to (A ∪ B)ᶜ?,B,De Morgan's law gives (A ∪ B)ᶜ = Aᶜ ∩ Bᶜ.,approved
+SFLA_APP_013,KC05,practice,How many elements are in the power set of a set containing three elements?,C,"A set with n elements has 2ⁿ subsets, so 2³ = 8.",approved
+SFLA_APP_014,KC05,practice,"If |A| = 2 and |B| = 3, what is |A × B|?",D,The Cartesian product contains |A| × |B| ordered pairs.,approved
+SFLA_APP_015,KC05,practice,"Which is the power set of {a, b}?",B,"The power set contains every subset: the empty set, both singleton sets and the complete set.",approved
+SFLA_APP_016,KC06,practice,What must normally be shown to prove that A = B?,C,Set equality can be proved by inclusion in both directions.,approved
+SFLA_APP_017,KC06,practice,What is an appropriate first step when proving A ⊆ B?,A,Select an arbitrary element of A and demonstrate that it must also belong to B.,approved
+SFLA_APP_018,KC06,practice,Which statement supports the proof of A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C)?,B,Distributing 'and' over 'or' gives (x ∈ A and x ∈ B) or (x ∈ A and x ∈ C).,approved
+SFLA_APP_019,KC07,practice,What is the first stage of a proof by mathematical induction?,B,The base case establishes that the statement is true for the initial value.,approved
+SFLA_APP_020,KC07,practice,"During the inductive step, what is assumed before proving P(k + 1)?",B,P(k) is assumed to be true as the inductive hypothesis.,approved
+SFLA_APP_021,KC07,practice,"For the induction proof of 1 + 2 + ... + n = n(n + 1)/2, which expression is obtained for k + 1?",A,The next term k + 1 is added to the expression supplied by the inductive hypothesis.,approved
+SFLA_APP_022,KC08,practice,When is a function injective?,B,An injective function does not map distinct inputs to the same output.,approved
+SFLA_APP_023,KC08,practice,When is a function surjective?,A,A surjective function reaches every element of its codomain.,approved
+SFLA_APP_024,KC08,practice,"For f: ℝ → ℝ defined by f(x) = x², which statement is correct?",D,"Different inputs such as 2 and −2 have the same output, and negative real numbers are not reached.",approved
+SFLA_APP_025,KC09,practice,What does (f ∘ g)(x) mean?,C,"The function g is applied first, followed by f.",approved
+SFLA_APP_026,KC09,practice,"If f(x) = 2x + 3, what is f⁻¹(x)?",B,Set y = 2x + 3 and rearrange to obtain x = (y − 3)/2.,approved
+SFLA_APP_027,KC09,practice,"If f and g are invertible, which expression equals (f ∘ g)⁻¹?",B,The order is reversed when a composition is inverted.,approved
+SFLA_NEW_01_01,KC01,practice,Which proposition is a tautology?,A,"P is either true or false, so P ∨ ¬P is always true.",draft
+SFLA_NEW_01_02,KC01,practice,"If P is false and Q is true, what is the truth value of P ∧ Q?",B,A conjunction is true only when both propositions are true.,draft
+SFLA_NEW_01_03,KC01,practice,Which is the contrapositive of P → Q?,C,The contrapositive reverses the implication and negates both propositions.,draft
+SFLA_NEW_02_01,KC02,practice,Which statement says that some integer is negative?,B,The existential quantifier asserts at least one negative integer.,draft
+SFLA_NEW_02_02,KC02,practice,"What is the negation of ∀n ∈ ℤ, n ≥ 0?",C,Negation changes the universal quantifier to an existential quantifier and negates the inequality.,draft
+SFLA_NEW_02_03,KC02,practice,Is the statement ∃n ∈ ℤ such that n² = 2 true?,A,The square roots of 2 are not integers.,draft
+SFLA_NEW_03_01,KC03,practice,"For any set A, which statement is always true?",A,The empty set is a subset of every set; membership is a different relation.,draft
+SFLA_NEW_03_02,KC03,practice,How many elements are in {x ∈ ℤ | −1 ≤ x ≤ 2}?,B,"The elements are −1, 0, 1 and 2.",draft
+SFLA_NEW_03_03,KC03,practice,"If A = {1, 2, 3}, which set is a subset of A?",C,"Every element of {1, 3} belongs to A.",draft
+SFLA_NEW_04_01,KC04,practice,"If A = {1, 2, 4} and B = {2, 3}, what is A ∪ B?",C,"Union contains each element appearing in either set, without repetition.",draft
+SFLA_NEW_04_02,KC04,practice,"What is the symmetric difference of {a, b} and {b, c}?",A,Symmetric difference contains elements in exactly one of the sets.,draft
+SFLA_NEW_04_03,KC04,practice,"If U = {1, 2, 3, 4} and A = {1, 4}, what is the complement of A in U?",D,The complement contains the elements of U that are absent from A.,draft
+SFLA_NEW_05_01,KC05,practice,How many subsets does a set with four elements have?,A,"A set with n elements has 2ⁿ subsets, and 2⁴ = 16.",draft
+SFLA_NEW_05_02,KC05,practice,"If A = {1, 2} and B = {a, b}, which set equals A × B?",B,The first coordinate comes from A and the second from B.,draft
+SFLA_NEW_05_03,KC05,practice,"Are the ordered pairs (1, 2) and (2, 1) equal?",C,Ordered pairs are equal only when their first coordinates and second coordinates agree.,draft
+SFLA_NEW_06_01,KC06,practice,Which condition characterises x ∈ A \ B?,A,Set difference retains the elements of A that are not in B.,draft
+SFLA_NEW_06_02,KC06,practice,"Which integer is a counterexample to ∀n ∈ ℤ, n² > 0?",B,"At n = 0, the square equals zero and is not strictly positive.",draft
+SFLA_NEW_06_03,KC06,practice,Which equivalence helps prove A ∪ B = B ∪ A?,C,"Logical disjunction is commutative, so both unions have the same members.",draft
+SFLA_NEW_07_01,KC07,practice,What is 1 + 3 + 5 + ... + (2n − 1) for a positive integer n?,B,The sum of the first n positive odd numbers is n².,draft
+SFLA_NEW_07_02,KC07,practice,"For an induction proof of 2ⁿ ≥ n + 1 for n ≥ 1, what does the base case n = 1 require?",A,"Substituting n = 1 gives 2¹ ≥ 1 + 1, which is true.",draft
+SFLA_NEW_07_03,KC07,practice,"After adding k + 1 to k(k + 1)/2, which expression results?",C,Factor k + 1: (k + 1)(k/2 + 1) = (k + 1)(k + 2)/2.,draft
+SFLA_NEW_08_01,KC08,practice,"For f: ℝ → ℝ, f(x) = 2x + 1, which statement is true?",B,"The nonzero slope makes the function injective, and x = (y − 1)/2 supplies a preimage for every real y.",draft
+SFLA_NEW_08_02,KC08,practice,"For f: ℝ → [0, ∞), f(x) = x², which statement is true?",C,"Every nonnegative number has a real square root, but x and −x have the same image.",draft
+SFLA_NEW_08_03,KC08,practice,"For f: {1, 2} → {a, b, c}, with f(1) = a and f(2) = b, what holds?",A,"Distinct inputs have distinct images, but c has no preimage.",draft
+SFLA_NEW_09_01,KC09,practice,"If f(x) = 2x + 1 and g(x) = x − 3, what is (f ∘ g)(x)?",A,Substitute g(x) into f: 2(x − 3) + 1 = 2x − 5.,draft
+SFLA_NEW_09_02,KC09,practice,"What is the inverse of f: ℝ → ℝ, f(x) = 3x − 6?",C,Solve y = 3x − 6 for x to obtain x = (y + 6)/3.,draft
+SFLA_NEW_09_03,KC09,practice,"If g(x) = x² and f(x) = x + 1, what is (g ∘ f)(x)?",D,"Apply f first, then square its output.",draft
+SFLA_NEW_10_01,KC10,practice,"Add [[1, 2], [3, 4]] and [[2, 0], [1, 2]].",B,"Add corresponding entries: 1+2, 2+0, 3+1 and 4+2.",draft
+SFLA_NEW_10_02,KC10,practice,"What is 2 multiplied by the matrix [[1, 2], [3, 4]]?",C,Scalar multiplication multiplies every entry by the scalar.,draft
+SFLA_NEW_10_03,KC10,practice,"What is the determinant of [[2, 1], [3, 4]]?",A,The determinant is ad − bc = 2×4 − 1×3 = 5.,draft
+SFLA_NEW_10_04,KC10,practice,"If A is 2×3 and B is 3×4, what is the size of AB?",D,The inner dimensions agree; the product has the outer dimensions 2×4.,draft
+SFLA_NEW_11_01,KC11,practice,Solve x + y = 5 and x − y = 1.,A,"Adding the equations gives 2x = 6, hence x = 3 and y = 2.",draft
+SFLA_NEW_11_02,KC11,practice,Solve 2x + y = 7 and x − y = 2.,D,"Add the equations to obtain 3x = 9, then y = x − 2 = 1.",draft
+SFLA_NEW_11_03,KC11,practice,Does replacing row R2 by R2 + 2R1 preserve the solutions of an augmented linear system?,A,Adding a multiple of one equation to another is an invertible elementary row operation.,draft
+SFLA_NEW_11_04,KC11,practice,"An augmented row is [0, 0 | 1]. What does it imply?",C,"The row states 0 = 1, so the system is inconsistent.",draft
+SFLA_NEW_12_01,KC12,practice,"What is the dot product of (1, 2) and (3, 4)?",C,The dot product is 1×3 + 2×4 = 11.,draft
+SFLA_NEW_12_02,KC12,practice,"Are (1, 0) and (0, 1) linearly independent in ℝ²?",A,"If a(1,0)+b(0,1)=(0,0), then both a and b must be zero.",draft
+SFLA_NEW_12_03,KC12,practice,"For T(x, y) = (2x, 3y), what is T(1, 2)?",B,"Apply the transformation to each coordinate: (2×1, 3×2).",draft
+SFLA_NEW_12_04,KC12,practice,Is T: ℝ → ℝ defined by T(x) = x + 1 linear?,D,Every linear transformation sends the zero vector to the zero vector; this map sends 0 to 1.,draft
+SFLA_NEW_01_04,KC01,pretest,"If P is true and Q is false, what is P ∨ Q?",B,A disjunction is true when at least one proposition is true.,draft
+SFLA_NEW_01_05,KC01,posttest,Which operation is true exactly when one of P and Q is true?,C,Exclusive or is true for the two cases in which the truth values differ.,draft
+SFLA_NEW_02_04,KC02,pretest,"What is the negation of ∀x ∃y R(x,y)?",C,Negate each quantifier and then the predicate.,draft
+SFLA_NEW_02_05,KC02,posttest,"Over the real numbers, which is the truth value of ∀x, x² ≥ 0?",D,The square of every real number is nonnegative.,draft
+SFLA_NEW_03_04,KC03,pretest,"What is the cardinality of {2, 2, 3, 4}?",A,Repeated notation does not create a second element 2.,draft
+SFLA_NEW_03_05,KC03,posttest,Which set is the set of even integers?,B,"Every even integer is twice an integer, and every twice-integer is even.",draft
+SFLA_NEW_04_04,KC04,pretest,"If two sets are disjoint, what is their intersection?",B,Disjoint sets have no common elements.,draft
+SFLA_NEW_04_05,KC04,posttest,"If |A|=5, |B|=4 and |A ∩ B|=2, what is |A ∪ B|?",C,Inclusion-exclusion gives 5 + 4 − 2 = 7.,draft
+SFLA_NEW_05_04,KC05,pretest,How many elements are in the power set of ∅?,A,Its only element is the empty set itself: P(∅) = {∅}.,draft
+SFLA_NEW_05_05,KC05,posttest,"For any set A, what is A × ∅?",D,"There is no possible second coordinate, so there are no ordered pairs.",draft
+SFLA_NEW_06_04,KC06,pretest,"If A ⊆ B, which equality must hold?",D,"Every element of A is already in B, so the intersection contains all of A.",draft
+SFLA_NEW_06_05,KC06,posttest,Which condition proves that sets A and B are equal?,A,Set equality is equivalence of membership for every element.,draft
+SFLA_NEW_07_04,KC07,pretest,Is the inductive hypothesis alone enough to prove a statement for all positive integers?,D,The base case and a valid inductive implication are also required.,draft
+SFLA_NEW_07_05,KC07,posttest,"If P(1) holds and P(k) implies P(k+1) for every k ≥ 1, what follows?",A,The principle of mathematical induction extends the base case through all positive integers.,draft
+SFLA_NEW_08_04,KC08,pretest,"For f: ℝ → ℝ, f(x)=x³, which property holds?",D,The function is strictly increasing and every real y has the real preimage cube root of y.,draft
+SFLA_NEW_08_05,KC08,posttest,"For f: ℝ → ℝ, f(x)=|x|, which property holds?",B,"Opposite inputs can have equal output, and negative codomain values have no preimage.",draft
+SFLA_NEW_09_04,KC09,pretest,"What is the inverse of f: ℝ → ℝ, f(x)=x−4?",B,Adding four reverses the subtraction of four.,draft
+SFLA_NEW_09_05,KC09,posttest,"If f(x)=2x and g(x)=x+3, what is (g ∘ f)(1)?",A,"First f(1)=2, then g(2)=5.",draft
+SFLA_NEW_10_05,KC10,pretest,"If I₂ is the 2×2 identity matrix and A is 2×2, what is I₂A?",C,The identity matrix leaves A unchanged under multiplication.,draft
+SFLA_NEW_10_06,KC10,posttest,"What is the determinant of the diagonal matrix [[3,0],[0,−2]]?",B,The determinant is the product of diagonal entries: 3×(−2)=−6.,draft
+SFLA_NEW_11_05,KC11,pretest,How many solutions do x+2y=4 and 2x+4y=8 have over ℝ?,B,The second equation is twice the first; both describe the same line.,draft
+SFLA_NEW_11_06,KC11,posttest,Solve x+y=2 and x−y=0.,D,Adding gives 2x=2 and then y=1.,draft
+SFLA_NEW_12_05,KC12,pretest,"What is the Euclidean length of (3,4)?",A,The length is √(3²+4²)=√25=5.,draft
+SFLA_NEW_12_06,KC12,posttest,"What is the span of {(1,0),(0,1)} over ℝ?",C,"Every vector (a,b) equals a(1,0)+b(0,1).",draft
